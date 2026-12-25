@@ -1,47 +1,63 @@
-# React Albums App 🎵
+# React Albums
 
-This is a simple React application that fetches and displays albums from a dummy API. Additionally, it allows users to add, update, and delete albums, even though these operations are dummy calls and won't actually modify the server data.
+A small React app for practising API calls. It loads a list of albums and lets you add, edit and delete them.
 
-## Features 🚀
+**Live demo:** https://react-albums.onrender.com<br>
+**Video demo:** https://youtu.be/ZqRKiNfgQLs
 
-- **Fetch and Show Albums**: The app fetches albums from the JSONPlaceholder API and displays them.
-- **Add Album**: Users can add a new album by filling out a form and making a POST request (dummy) to the API.
-- **Update Album**: Users can update an existing album by clicking on the update icon. This makes a PUT request (dummy) to the API.
-- **Delete Album**: Users can delete an album by clicking on the delete icon. This triggers a DELETE request (dummy) to the API.
+![Album list](docs/screenshots/home.png)
 
-## Technologies Used 💻
+## Features
 
-- React
-- Fetch API for making HTTP requests
-- uuid library for generating unique IDs
-- react-toastify for displaying notifications
+- Load albums from an API
+- Add, edit and delete albums
+- Edit and delete icons appear when you hover over an album
+- Message after every action
+- Loading animation while albums load
 
-## How to Run 🏃‍♂️
+## Adding an Album
 
-1. **Clone the repository**:
-   git clone https://github.com/ParmodKumar28/React-Albums
-   cd react-albums
+![Add album form](docs/screenshots/add.png)
 
-2. **Install dependencies**:
-   npm install
+*Album names shown here are sample data.*
 
-3. **Run the app**:
-   npm start
+## Tech Stack
 
-The app will be accessible at http://localhost:3000.
+| Part | Technology |
+| --- | --- |
+| UI | React 18 (Create React App) |
+| Data | [JSONPlaceholder](https://jsonplaceholder.typicode.com) with the Fetch API |
+| Messages | React Toastify |
+| Styling | CSS Modules |
 
-## Note 📝
+## Getting Started
 
-The application makes dummy requests to the JSONPlaceholder API, so no actual modifications will be made on the server.
+You need [Node.js](https://nodejs.org) installed.
 
-## Live Link:
+```bash
+git clone https://github.com/ParmodKumar28/React-Albums.git
+cd React-Albums
+npm install
+npm start
+```
 
-https://react-albums.onrender.com
+Open `http://localhost:3000` in your browser.
 
-## Youtube Video:
+JSONPlaceholder is a practice API that doesn't save changes, so the original list comes back when you refresh.
 
-https://youtu.be/ZqRKiNfgQLs
+## Project Structure
 
-## Demo Video:
+```
+src/
+├── Components/
+│   ├── Album/         # One album card
+│   ├── Albums List/   # All albums
+│   ├── Form/          # Add and edit form
+│   ├── Loader/
+│   └── Navbar/
+└── App.js             # Album state and API calls
+```
 
-https://github.com/ParmodKumar28/React-Albums/assets/91540271/441de2f8-168b-4c99-9b61-6119c8a8beba
+## Author
+
+**Parmod Kumar** – [@ParmodKumar28](https://github.com/ParmodKumar28)
